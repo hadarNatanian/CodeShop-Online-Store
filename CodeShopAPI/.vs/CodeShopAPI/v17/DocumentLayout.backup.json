@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D2AF2E9-CBD3-4271-A09F-B41393DE55D1}|Dal\\Dal.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\dal\\purchasedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D2AF2E9-CBD3-4271-A09F-B41393DE55D1}|Dal\\Dal.csproj|solutionrelative:dal\\purchasedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D2AF2E9-CBD3-4271-A09F-B41393DE55D1}|Dal\\Dal.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\dal\\purchasedetailsdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D2AF2E9-CBD3-4271-A09F-B41393DE55D1}|Dal\\Dal.csproj|solutionrelative:dal\\purchasedetailsdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99BD5A2D-EE23-49B0-8ADC-B6B4FC6ED89E}|Bll\\Bll.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\bll\\purchasedetailsbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99BD5A2D-EE23-49B0-8ADC-B6B4FC6ED89E}|Bll\\Bll.csproj|solutionrelative:bll\\purchasedetailsbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99BD5A2D-EE23-49B0-8ADC-B6B4FC6ED89E}|Bll\\Bll.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\bll\\purchasebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99BD5A2D-EE23-49B0-8ADC-B6B4FC6ED89E}|Bll\\Bll.csproj|solutionrelative:bll\\purchasebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F07FCEC-DAC6-479C-9C54-E12CEC9690C9}|CodeShopApi\\CodeShopApi.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\codeshopapi\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F07FCEC-DAC6-479C-9C54-E12CEC9690C9}|CodeShopApi\\CodeShopApi.csproj|solutionrelative:codeshopapi\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FC88DA-B993-4BA4-BEC4-D8F127430DEE}|IDal\\IDal.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\idal\\ipurchasedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FC88DA-B993-4BA4-BEC4-D8F127430DEE}|IDal\\IDal.csproj|solutionrelative:idal\\ipurchasedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E19FFDE-9BB0-436F-A992-65B9FDD48063}|IBll\\IBll.csproj|d:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\codeshop\\codeshopapi\\ibll\\ipurchasebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E19FFDE-9BB0-436F-A992-65B9FDD48063}|IBll\\IBll.csproj|solutionrelative:ibll\\ipurchasebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PurchaseDetailsDal.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Dal\\PurchaseDetailsDal.cs",
+              "RelativeDocumentMoniker": "Dal\\PurchaseDetailsDal.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Dal\\PurchaseDetailsDal.cs",
+              "RelativeToolTip": "Dal\\PurchaseDetailsDal.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:18:41.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PurchaseDetailsBll.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Bll\\PurchaseDetailsBll.cs",
+              "RelativeDocumentMoniker": "Bll\\PurchaseDetailsBll.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Bll\\PurchaseDetailsBll.cs",
+              "RelativeToolTip": "Bll\\PurchaseDetailsBll.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAYwB4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:55:55.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPurchaseDal.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\IDal\\IPurchaseDal.cs",
+              "RelativeDocumentMoniker": "IDal\\IPurchaseDal.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\IDal\\IPurchaseDal.cs",
+              "RelativeToolTip": "IDal\\IPurchaseDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:25:26.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPurchaseBll.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\IBll\\IPurchaseBll.cs",
+              "RelativeDocumentMoniker": "IBll\\IPurchaseBll.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\IBll\\IPurchaseBll.cs",
+              "RelativeToolTip": "IBll\\IPurchaseBll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:25:25.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\CodeShopApi\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "CodeShopApi\\Controllers\\PurchaseController.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\CodeShopApi\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "CodeShopApi\\Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:25:20.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PurchaseBll.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Bll\\PurchaseBll.cs",
+              "RelativeDocumentMoniker": "Bll\\PurchaseBll.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Bll\\PurchaseBll.cs",
+              "RelativeToolTip": "Bll\\PurchaseBll.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:25:14.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PurchaseDal.cs",
+              "DocumentMoniker": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Dal\\PurchaseDal.cs",
+              "RelativeDocumentMoniker": "Dal\\PurchaseDal.cs",
+              "ToolTip": "D:\\programing\\\u05E9\u05E0\u05D4 \u05D1\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8\u05D9\u05DD\\CodeShop\\CodeShopAPI\\Dal\\PurchaseDal.cs",
+              "RelativeToolTip": "Dal\\PurchaseDal.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:25:23.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

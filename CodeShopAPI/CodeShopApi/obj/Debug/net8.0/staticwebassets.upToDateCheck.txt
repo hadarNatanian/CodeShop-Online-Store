@@ -1,0 +1,4 @@
+wwwroot\images\CodeLab-Logo.png
+wwwroot\images\DevTools-Logo.png
+wwwroot\images\LogicWorks-Logo.png
+wwwroot\images\SmartFunctions-Logo.png
